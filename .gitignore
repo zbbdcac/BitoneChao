@@ -1,0 +1,33 @@
+# ── Flutter / Dart 构建产物 ─────────────────────────────
+.dart_tool/
+.pub/
+.pub-cache/
+build/
+**/build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+
+# ── Android ────────────────────────────────────────────
+android/.gradle/
+android/.kotlin/
+android/app/.cxx/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# ── 本仓库不收录 ───────────────────────────────────────
+# 上游的 CI 工作流（push 时会自动跑，本仓库未启用）
+/.github/
+# 上游的旧版界面截图（与本仓库自选 UI 不一致）
+/img/
+
+# ── 本地杂项 ───────────────────────────────────────────
+*.apk
+*.aab
+*.log
+.DS_Store
+Thumbs.db
