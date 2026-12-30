@@ -25,6 +25,7 @@ BitoneChao 不是什么新的音乐软件，它是在开源项目 **md3Music**�
 | 改动 | 说明 |
 |---|---|
 | 改名 + 自绘图标 | 应用名 BitoneChao；图标为自绘的原创图形（暖色渐变 + B + 声波条），不含第三方 IP |
+| 包名 / 共存 | `applicationId` 从 `com.md3music.md3music` 改为 `com.zbbdcac.bitonechao`，与原版 MD3Music 互不冲突、可同时安装（数据各自独立）；仍可用 `--android-project-arg=md3ApplicationId=…` 覆盖 |
 | 新播放页 | 方形圆角封面 + 三行歌词；点「词」或歌词区域进全屏歌词 |
 | 逐字歌词 | 当前行按 KRC 逐字时间戳扫光（整页歌词也支持）；无逐字数据时按整行时长均摊 |
 | 全屏歌词 | 顶部/底部渐隐（约 5 行）|

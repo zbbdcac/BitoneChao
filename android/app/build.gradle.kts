@@ -111,10 +111,12 @@ android {
 
 
     defaultConfig {
-        // CI 的原子随身听兼容包只覆盖 applicationId；namespace、Kotlin 包路径和
-        // MethodChannel 名保持不变，避免复制或改写原生代码。
+        // 默认包名改为 com.zbbdcac.bitonechao —— 与原版 MD3Music 的
+        // com.md3music.md3music 不同，两者可以同时安装（数据与登录各自独立）。
+        // 仍可用 --android-project-arg=md3ApplicationId=... 覆盖；namespace、
+        // Kotlin 包路径和 MethodChannel 名保持不变。
         applicationId = providers.gradleProperty("md3ApplicationId")
-            .getOrElse("com.md3music.md3music")
+            .getOrElse("com.zbbdcac.bitonechao")
         minSdk = flutter.minSdkVersion
         targetSdk = 35
         versionCode = flutter.versionCode
@@ -332,4 +334,3 @@ tasks.matching { it.name.startsWith("compile") && it.name.endsWith("JavaWithJava
             )
         }
     }
-

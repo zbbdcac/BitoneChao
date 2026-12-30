@@ -15,6 +15,9 @@
 - **品牌**：应用名 / 界面文案 `MD3Music` → `BitoneChao`。
   启动图标、`assets/images/app_icon.webp`、通知栏小图标改为**自绘原创图形**
   （暖色渐变圆角方块 + 白色 B + 声波条），不含第三方卡通角色。
+- **包名（applicationId）**：`com.md3music.md3music` → `com.zbbdcac.bitonechao`
+  （`android/app/build.gradle.kts` 的 `md3ApplicationId` 默认值），
+  可以和原版 MD3Music 同时安装；namespace / Kotlin 包路径 / MethodChannel 名未变。
 - **播放页**：新建酷狗风格播放页（`lib/modules/player/kugou_full_player.dart`）：
   方形圆角封面 + 三行歌词 + 「词」；工具行（喜欢 / 评论 / 麦克风伴奏 / 设置）；
   进度条；上一首 / 播放 / 下一首 / 播放列表。
